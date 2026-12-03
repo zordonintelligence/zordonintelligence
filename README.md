@@ -14,9 +14,9 @@ and to production. One team: product design, engineering, data, infrastructure.
 
 ## What we publish here
 
-**[nowe-firmy-mcp](https://github.com/zordonintelligence/nowe-firmy-mcp)** — MCP server for the
-Polish business registry (CEIDG): 5.81M records, daily 07:00 updates, PKD and industry filters,
-businesses with a future start date, Mini-CRM tools.
+**[nowe-firmy-mcp — CEIDG MCP server](https://github.com/zordonintelligence/nowe-firmy-mcp)** — MCP
+server for the Polish business registry (CEIDG): 5.81M sole proprietorships, daily 07:00 updates,
+PKD and industry filters, businesses with a future start date, Mini-CRM tools.
 
 ## Products
 
